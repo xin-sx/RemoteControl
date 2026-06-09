@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">远程控制</string>
+    <string name="controller_name">控制端</string>
+    <string name="controlled_name">被控端</string>
+
+    <!-- 控制端 -->
+    <string name="enter_ip">输入被控端 IP 地址</string>
+    <string name="enter_port">输入端口号</string>
+    <string name="connect">连接</string>
+    <string name="disconnect">断开</string>
+    <string name="connecting">正在连接...</string>
+    <string name="connected">已连接</string>
+    <string name="connection_failed">连接失败</string>
+
+    <!-- 被控端 -->
+    <string name="start_service">开启服务</string>
+    <string name="stop_service">停止服务</string>
+    <string name="service_running">服务运行中</string>
+    <string name="service_stopped">服务已停止</string>
+    <string name="wait_connection">等待控制端连接...</string>
+    <string name="current_ip">当前 IP:</string>
+    <string name="current_port">当前端口:</string>
+
+    <!-- 授权 -->
+    <string name="authorize_request">控制请求</string>
+    <string name="authorize_message">是否允许远程控制？</string>
+    <string name="authorize_allow">允许</string>
+    <string name="authorize_deny">拒绝</string>
+    <string name="remember_authorization">记住授权</string>
+
+    <!-- 通知 -->
+    <string name="notification_title">远程控制服务</string>
+    <string name="notification_content">服务正在运行中</string>
+
+    <!-- 通用 -->
+    <string name="default_ip">192.168.1.100</string>
+    <string name="default_port">8888</string>
+</resources>
